@@ -1,5 +1,6 @@
 function closePage() {
     window.close();
+    history.back(); 
 }
 
 if (!navigator.clipboard) {
